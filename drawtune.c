@@ -41,6 +41,9 @@
 #include "sizes.h"
 #include "parseabc.h"
 #include "drawtune.h"
+#include <string.h>
+#include <stdlib.h>
+#include <ctype.h>
 
 /* external functions  and variables */
 extern struct tune thetune;

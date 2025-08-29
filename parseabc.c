@@ -78,8 +78,7 @@
 #include <stdlib.h>
 #include <string.h>
 #else
-extern char *malloc ();
-extern char *strchr ();
+#include <ctype.h>
 #endif
 
 int note2midi (char** s, char* word); /*[SS] 2022-12-27 added word */

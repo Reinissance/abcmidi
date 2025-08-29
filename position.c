@@ -30,7 +30,9 @@
 #endif
 
 #include <stdio.h>
+#include <stdlib.h>
 #ifdef ANSILIBS
+#include <stdlib.h>
 #include <stdlib.h>
 #endif
 #include "abc.h"

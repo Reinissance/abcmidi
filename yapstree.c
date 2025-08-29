@@ -24,6 +24,9 @@
 
 #define VERSION "1.94 April 30 2024 yaps"
 #include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <ctype.h>
 #ifdef USE_INDEX
 #define strchr index
 #endif
