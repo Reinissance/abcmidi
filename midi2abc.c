@@ -46,7 +46,9 @@
  */
 
 #define VERSION "3.64 June 14 2025 midi2abc"
-
+#include <stdlib.h>
+#include <string.h>
+#include <ctype.h>
 #include <limits.h>
 /* Microsoft Visual C++ Version 6.0 or higher */
 #ifdef _MSC_VER
@@ -70,8 +72,8 @@
 #include <stdlib.h>
 #include <ctype.h>
 #else
-extern char* malloc();
-extern char* strchr();
+// extern char* malloc();
+// extern char* strchr();
 #endif
 #include "midifile.h"
 #define BUFFSIZE 200
